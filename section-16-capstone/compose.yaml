@@ -1,0 +1,56 @@
+name: ladle-and-loom-desk
+
+x-desk: &desk
+  build:
+    context: .
+    dockerfile: ${DESK_DOCKERFILE:-python/Dockerfile}
+  environment: &desk-env
+    DESK_BUILD: ${DESK_BUILD:-mine}
+    DESK_DB: postgresql://desk:${DESK_PG_PASSWORD:-local-only}@postgres:5432/desk
+    DESK_MODEL: ${DESK_MODEL:-local}
+    LOCAL_BASE_URL: http://host.docker.internal:11434/v1
+    ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+    DESK_TOKEN: ${DESK_TOKEN:?run the setup lines in guide/upgrade-5-compose.md first}
+    DESK_AUDIT_KEY: ${DESK_AUDIT_KEY:?run the setup lines in guide/upgrade-5-compose.md first}
+    DESK_IDP_PUBLIC_KEY: ${DESK_IDP_PUBLIC_KEY:?run the setup lines in guide/upgrade-5-compose.md first}
+    OTEL_EXPORTER_OTLP_ENDPOINT: http://aspire:18890
+  depends_on:
+    postgres:
+      condition: service_healthy
+
+services:
+  postgres:
+    image: postgres:19
+    environment:
+      POSTGRES_USER: desk
+      POSTGRES_PASSWORD: ${DESK_PG_PASSWORD:-local-only}
+      POSTGRES_DB: desk
+    ports: ["127.0.0.1:5432:5432"]
+    volumes: ["desk-postgres:/var/lib/postgresql"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U desk -d desk"]
+      interval: 2s
+      retries: 15
+
+  aspire:
+    image: mcr.microsoft.com/aspire/dashboard:17.0
+    environment:
+      ASPIRE_DASHBOARD_UNSECURED_ALLOW_ANONYMOUS: "true"
+    ports: ["127.0.0.1:18888:18888"]
+
+  desk-a:
+    <<: *desk
+    environment:
+      <<: *desk-env
+      OTEL_SERVICE_NAME: desk-a
+    ports: ["127.0.0.1:8001:${DESK_PORT:-8000}"]
+
+  desk-b:
+    <<: *desk
+    environment:
+      <<: *desk-env
+      OTEL_SERVICE_NAME: desk-b
+    ports: ["127.0.0.1:8002:${DESK_PORT:-8000}"]
+
+volumes:
+  desk-postgres:

@@ -1,0 +1,9 @@
+[project]
+name = "section-05-lab"
+version = "0.1.0"
+description = "Building AI Agents · Section 5 lab: debug this broken agent"
+requires-python = ">=3.15"
+dependencies = []
+
+[tool.uv]
+package = false

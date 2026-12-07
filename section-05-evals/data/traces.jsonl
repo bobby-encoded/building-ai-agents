@@ -1,0 +1,1 @@
+{"trace_id": "tr-0412", "when": "2026-11-20", "input": "My pour-over set from order 3141 arrived chipped.", "output": {"label": "general", "priority": "low", "reply": "Thanks for asking! Yes, we ship there. Standard delivery takes 5-8 business days."}, "feedback": "thumbs-down", "note": "Customer reported damage; the reply talks about shipping."}

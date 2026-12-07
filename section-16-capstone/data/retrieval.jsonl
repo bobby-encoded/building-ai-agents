@@ -1,0 +1,30 @@
+{"id": "q01", "split": "dev", "question": "How long does a card refund take?", "expected": "refunds.md#Refund timing"}
+{"id": "q02", "split": "dev", "question": "When will my money be back in my account?", "expected": "refunds.md#Refund timing"}
+{"id": "q03", "split": "held-out", "question": "Do you sell gift cards?", "expected": "payments.md#Gift cards"}
+{"id": "q04", "split": "dev", "question": "Can I wash my linen throw at 60 degrees?", "expected": "care.md#Washing linen"}
+{"id": "q05", "split": "dev", "question": "How much does express shipping cost?", "expected": "shipping.md#Shipping costs"}
+{"id": "q06", "split": "held-out", "question": "Tracking hasn't updated for a week. What should I do?", "expected": "shipping.md#Lost parcels"}
+{"id": "q07", "split": "dev", "question": "How long does the password reset link work?", "expected": "account-privacy.md#Resetting your password"}
+{"id": "q08", "split": "dev", "question": "Do you accept cryptocurrency?", "expected": "payments.md#Accepted payment methods"}
+{"id": "q09", "split": "held-out", "question": "How many days do I have to return unused items?", "expected": "returns.md#Return window"}
+{"id": "q10", "split": "dev", "question": "My parcel never showed up", "expected": "shipping.md#Lost parcels"}
+{"id": "q11", "split": "dev", "question": "The mug came smashed in the box", "expected": "refunds.md#Damaged items"}
+{"id": "q12", "split": "held-out", "question": "Can I tumble dry the linen?", "expected": "care.md#Drying linen"}
+{"id": "q13", "split": "dev", "question": "The duvet cover is too small, can I get a bigger one?", "expected": "exchanges.md#Size exchanges"}
+{"id": "q14", "split": "dev", "question": "Do you deliver to Germany?", "expected": "international.md#Countries we ship to"}
+{"id": "q15", "split": "held-out", "question": "Will I have to pay import tax on my order?", "expected": "international.md#Customs and import duties"}
+{"id": "q16", "split": "dev", "question": "When do you take the money from my card?", "expected": "payments.md#When you are charged"}
+{"id": "q17", "split": "dev", "question": "My payment didn't go through", "expected": "payments.md#Failed payments"}
+{"id": "q18", "split": "held-out", "question": "Who pays for the postage when I send something back?", "expected": "returns.md#Return postage"}
+{"id": "q19", "split": "dev", "question": "Can I return a candle I already lit?", "expected": "returns.md#Items you cannot return"}
+{"id": "q20", "split": "dev", "question": "The kettle stopped working after three months", "expected": "warranty.md#What the warranty covers"}
+{"id": "q21", "split": "held-out", "question": "Please remove all my personal information", "expected": "account-privacy.md#Deleting your account"}
+{"id": "q22", "split": "dev", "question": "How soon will my order arrive?", "expected": "shipping.md#Delivery times"}
+{"id": "q23", "split": "dev", "question": "Is the price in Canadian dollars?", "expected": "payments.md#Prices and currency"}
+{"id": "q24", "split": "held-out", "question": "I want a different colour instead", "expected": "exchanges.md#Different products"}
+{"id": "q25", "split": "dev", "question": "Can I pay with Apple Pay?", "expected": "payments.md#Accepted payment methods"}
+{"id": "q26", "split": "dev", "question": "How long does a PayPal refund take?", "expected": "refunds.md#Refund timing"}
+{"id": "q27", "split": "held-out", "question": "Do you take Amex?", "expected": "payments.md#Accepted payment methods"}
+{"id": "q28", "split": "dev", "question": "Is express shipping available to Australia?", "expected": "international.md#International delivery times"}
+{"id": "q29", "split": "dev", "question": "Is sales tax included in the price?", "expected": "payments.md#Prices and currency"}
+{"id": "q30", "split": "held-out", "question": "How long is the order on hold after a failed payment?", "expected": "payments.md#Failed payments"}

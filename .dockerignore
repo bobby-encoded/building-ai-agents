@@ -1,0 +1,8 @@
+.env
+.env.*
+**/.venv
+**/__pycache__
+**/bin
+**/obj
+**/*.sqlite3
+.git

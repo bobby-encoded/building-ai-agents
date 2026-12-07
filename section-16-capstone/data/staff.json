@@ -1,0 +1,4 @@
+{
+  "note": "Who the local stand-in sign-in (POST /login) gives a refunds:approve token to. Only for trying the desk on your own machine: a deployed desk has no /login, and your identity provider decides who is staff.",
+  "approvers": ["sam", "ana"]
+}

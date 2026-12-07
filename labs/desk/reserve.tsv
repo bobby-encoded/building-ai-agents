@@ -1,0 +1,11 @@
+ticket	question	source	fact
+r01	Do you accept cheques?	payments.md#Accepted payment methods	do not accept
+r02	What happens if a payment fails?	payments.md#Failed payments	48 hours
+r03	What temperature should I wash linen at?	care.md#Washing linen	30 °C
+r04	How much does standard shipping cost below $50?	shipping.md#Shipping costs	$5.95
+r05	How many characters does a password need?	account-privacy.md#Creating an account	12 characters
+r06	Will I get a partial refund for damaged items?	refunds.md#Refund amount	do not issue partial
+r07	What happens if my tracking has not updated for 7 days?	shipping.md#Lost parcels	contact support; replacement or a full refund
+r08	Do you have a showroom in Halifax?	-	-
+r09	Can you engrave a gift?	-	-
+r10	Will you restock this kettle next week?	-	-

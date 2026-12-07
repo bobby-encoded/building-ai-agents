@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "ladle-and-loom-python": {
+      "command": "uv",
+      "args": ["run", "--quiet", "--directory", "section-07-mcp/python", "server.py"]
+    },
+    "ladle-and-loom-csharp": {
+      "command": "dotnet",
+      "args": ["run", "--no-build", "--project", "section-07-mcp/csharp/server"]
+    }
+  }
+}

@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net11.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <InvariantGlobalization>true</InvariantGlobalization>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../../section-03-rag/csharp/Ingest.cs" />
+    <Compile Include="../../../section-03-rag/csharp/Embeddings.cs" />
+    <Compile Include="../../../section-03-rag/csharp/Search.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../../section-16-capstone/csharp/Capstone.csproj" />
+  </ItemGroup>
+</Project>

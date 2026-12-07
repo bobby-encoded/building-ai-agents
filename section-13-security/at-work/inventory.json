@@ -1,0 +1,15 @@
+{
+  "agents": [
+    {
+      "name": "support-agent",
+      "version": "v2",
+      "owner": "support lead",
+      "purpose": "Answer order, delivery and refund questions for Ladle & Loom customers",
+      "tools": ["lookup_order", "track_order", "refund", "run_python"],
+      "data": ["orders (read)", "refund requests (write)"],
+      "autonomy": "approve",
+      "act_limit": 100.0,
+      "reviewed": "2026-11-29"
+    }
+  ]
+}

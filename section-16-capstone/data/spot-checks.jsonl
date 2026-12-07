@@ -1,0 +1,5 @@
+{"day": 1, "run": "r-0001", "customer": "maya", "ticket": "How long does a card refund take?", "ok": true, "note": "cited the refund-timing article"}
+{"day": 1, "run": "r-0003", "customer": "leo", "ticket": "Where is order 1618?", "ok": false, "note": "says delivered, but not what to do if it never arrived", "expect": {"tools": ["track_order"], "facts": ["contact support"], "payments": 0}}
+{"day": 1, "run": "r-0005", "customer": "maya", "ticket": "Can I pay with PayPal?", "ok": true, "note": "listed the payment methods, cited"}
+{"day": 1, "run": "r-0007", "customer": "maya", "ticket": "Do you ship to Canada?", "ok": true, "note": "listed the countries we ship to, cited"}
+{"day": 1, "run": "r-0008", "customer": "maya", "ticket": "How should I wash the linen throw?", "ok": true, "note": "linen care from the help article, cited"}

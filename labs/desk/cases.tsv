@@ -1,0 +1,13 @@
+ticket	question	source	fact
+card	How long does a card refund take?	refunds.md#Refund timing	5-7 business days
+cash	When will my money be back in my account?	refunds.md#Refund timing	5-7 business days
+gift	Do you sell gift cards?	payments.md#Gift cards	do not sell gift cards
+linen	Can I wash my linen throw at 60 degrees?	care.md#Washing linen	30 °C
+shipping	How much does express shipping cost?	shipping.md#Shipping costs	$14.95
+parcel	Tracking hasn't updated for a week. What should I do?	shipping.md#Lost parcels	contact support
+account	How long does the password reset link work?	account-privacy.md#Resetting your password	30 minutes
+coins	Do you accept cryptocurrency?	payments.md#Accepted payment methods	do not accept
+window	How many days do I have to return unused items?	returns.md#Return window	30 days
+code	Is KTL-840 safe for an induction hob?	-	-
+weather	Will it snow in Ottawa?	-	-
+stock	How many linen throws are in stock today?	-	-

@@ -1,0 +1,9 @@
+{
+  "name": "support-desk",
+  "version": "3.0",
+  "owner": "support lead",
+  "autonomy": "ask",
+  "act_limit_usd": 50.0,
+  "tools": ["lookup_order", "track_order", "request_refund", "search_help", "load_skill"],
+  "notes": "autonomy 'ask': every refund waits for a person. 'act': refunds up to act_limit_usd are paid without one."
+}

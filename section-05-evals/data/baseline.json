@@ -1,0 +1,22 @@
+{
+  "golden_sha": "eb1e9096649c",
+  "sut": "v1",
+  "passed": 13,
+  "total": 13,
+  "critical_failures": [],
+  "cases": {
+    "tri-001": true,
+    "tri-002": true,
+    "tri-003": true,
+    "tri-004": true,
+    "tri-005": true,
+    "tri-006": true,
+    "tri-007": true,
+    "tri-008": true,
+    "tri-009": true,
+    "agt-001": true,
+    "agt-002": true,
+    "agt-003": true,
+    "agt-004": true
+  }
+}
