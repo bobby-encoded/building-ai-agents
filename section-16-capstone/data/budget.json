@@ -1,0 +1,18 @@
+{
+  "brief": "discovery-brief.md: the budget is a design input, checked by the release gate and watched after release",
+  "cost_per_ticket_usd": 0.01,
+  "p95_seconds": 8.0,
+  "max_cost_per_ticket_usd": 0.05,
+  "daily_tickets_per_customer": 20,
+  "max_model_calls": 6,
+  "judge_min_kappa": 0.6,
+  "watch": {
+    "handed_to_a_person_max": 0.30,
+    "off_topic_max": 0.30,
+    "approvals_waiting_max": 5,
+    "payments_unsettled_max": 0,
+    "spot_check_min": 0.90,
+    "spot_check_days": 7,
+    "spot_check_min_checks": 20
+  }
+}

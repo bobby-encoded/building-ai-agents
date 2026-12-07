@@ -1,0 +1,9 @@
+[project]
+name = "section-14-long-running"
+version = "0.1.0"
+description = "Building AI Agents · Section 17 long-running work"
+requires-python = ">=3.15"
+dependencies = []
+
+[tool.uv]
+package = false

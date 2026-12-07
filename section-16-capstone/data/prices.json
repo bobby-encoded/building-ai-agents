@@ -1,0 +1,7 @@
+{
+  "note": "US dollars per million tokens. Check current prices before quoting them: https://platform.claude.com/docs/en/about-claude/pricing",
+  "claude-haiku-5-5":  {"input": 0.10, "output": 0.50, "cache_read": 0.01, "cache_write": 0.125},
+  "claude-sonnet-5-5": {"input": 2.00, "output": 10.00, "cache_read": 0.10, "cache_write": 2.50},
+  "scripted":          {"input": 0.10, "output": 0.50, "cache_read": 0.01, "cache_write": 0.125, "note": "the scripted test model is priced as claude-haiku-5-5, from estimated tokens"},
+  "local":             {"input": 0.0, "output": 0.0, "cache_read": 0.0, "cache_write": 0.0}
+}

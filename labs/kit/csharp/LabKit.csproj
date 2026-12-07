@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net11.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <InvariantGlobalization>true</InvariantGlobalization>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Anthropic" Version="13.18.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="../../../section-01-checks-in-code/csharp/Models.cs" Link="Course/Models.cs" />
+    <Compile Include="../../../section-01-checks-in-code/csharp/LocalModel.cs" Link="Course/LocalModel.cs" />
+    <Compile Include="../../../section-01-checks-in-code/csharp/Tools.cs" Link="Course/Tools.cs" />
+    <Compile Include="../../../section-03-rag/csharp/Evaluate.cs" Link="Course/Evaluate.cs" />
+    <Compile Include="../../../section-03-rag/csharp/Ingest.cs" Link="Course/Ingest.cs" />
+    <Compile Include="../../../section-03-rag/csharp/Embeddings.cs" Link="Course/Embeddings.cs" />
+    <Compile Include="../../../section-03-rag/csharp/Search.cs" Link="Course/Search.cs" />
+    <Compile Include="../../../section-03-rag/csharp/Answer.cs" Link="Course/Answer.cs" />
+    <Compile Include="../../../section-03-rag/csharp/Rewrite.cs" Link="Course/Rewrite.cs" />
+    <Compile Include="../../../section-05-evals/csharp/Harness.cs" Link="Course/Harness.cs" />
+    <Compile Include="../../../section-05-evals/csharp/Sut.cs" Link="Course/Sut.cs" />
+    <Compile Include="../../../section-05-evals/csharp/Graders.cs" Link="Course/Graders.cs" />
+    <Compile Include="../../../section-05-evals/csharp/Judge.cs" Link="Course/Judge.cs" />
+    <Compile Include="../../../section-05-evals/csharp/Py.cs" Link="Course/Py.cs" />
+    <Compile Include="../../../section-09-cost-and-reliability/csharp/Llm.cs" Link="Course/Llm.cs" />
+  </ItemGroup>
+
+</Project>

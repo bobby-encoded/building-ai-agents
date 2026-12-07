@@ -1,0 +1,9 @@
+[project]
+name = "section-10-context-and-memory"
+version = "0.1.0"
+description = "Building AI Agents · Section 11 memory and context engineering"
+requires-python = ">=3.15"
+dependencies = []
+
+[tool.uv]
+package = false

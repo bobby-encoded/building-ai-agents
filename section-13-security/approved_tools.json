@@ -1,0 +1,9 @@
+{
+  "server": "parcel-tracker, a courier's MCP server (not ours)",
+  "approved_on": "2026-12-06",
+  "approved_by": "a person who read every tool's name, description and schema",
+  "tools": {
+    "lookup_order": "sha256:8e92c76dc678378328b419b7eaef6def27ebcd8362cd2c668eb087bcd08b0022",
+    "get_delivery_estimate": "sha256:8d3afed33b6bd54a78f5c9b6d3fc011a4783ca294566017eaeaa37295e36153c"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "_about": "Lesson 11.7. Resolved tickets the agent may learn from, the failed ticket that leads to a lesson, and a small golden set. Made up for the course.",
+  "tickets": [
+    {"id": "T-101", "customer": "maya", "text": "My order 3141 arrived cracked.", "reply": "refund_review", "resolved": true, "shareable": false},
+    {"id": "T-102", "customer": "leo", "text": "My mug came chipped, order 1618.", "reply": "refund_review", "resolved": true, "shareable": false},
+    {"id": "T-103", "customer": "sam", "text": "The bowl came chipped on one side.", "reply": "refund_review", "resolved": true, "shareable": true},
+    {"id": "T-104", "customer": "ana", "text": "Tracking says delivered but the parcel never came.", "reply": "missing_parcel", "resolved": true, "shareable": true},
+    {"id": "T-105", "customer": "ben", "text": "The parcel never came and I want answers today.", "reply": "missing_parcel", "resolved": false, "shareable": true}
+  ],
+  "failed": {"id": "T-106", "customer": "leo", "text": "Where is my order?", "went_wrong": "looked up the wrong order instead of asking which one"},
+  "golden": [
+    {"ticket": "Where is order 2718?", "want": "status"},
+    {"ticket": "Order 3141 arrived cracked.", "want": "refund_review"},
+    {"ticket": "My teapot came chipped, order 4242.", "want": "refund_review"},
+    {"ticket": "It says delivered but the parcel never came, order 2718.", "want": "missing_parcel"},
+    {"ticket": "Where is my order?", "want": "ask_for_number"},
+    {"ticket": "Is order 3141 late?", "want": "status"}
+  ]
+}

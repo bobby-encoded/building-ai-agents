@@ -1,0 +1,9 @@
+[project]
+name = "section-11-multi-agent"
+version = "0.1.0"
+description = "Building AI Agents · Section 12 when one agent isn't enough"
+requires-python = ">=3.15"
+dependencies = []
+
+[tool.uv]
+package = false

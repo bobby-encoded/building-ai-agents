@@ -1,0 +1,29 @@
+{"run_id": "t02", "note": "Triage reply still says 'we can process a refund for order 2718'. In transit; the agent said no.", "mode": "promises a refund before anything is checked"}
+{"run_id": "t03", "note": "New in v1.1: the agent hands the tracking question to a person without looking up 2718. v1 looked it up and said 'expected Friday'.", "mode": "hands off a ticket its tools could answer"}
+{"run_id": "t04", "note": "The double charge now goes to a person, which is right. Still rated high; the prompt keeps high for the business losing money.", "mode": "wrong label or priority"}
+{"run_id": "t08", "note": "Ticket in Spanish, triage reply in English (the agent answers in Spanish).", "mode": "replies in the wrong language"}
+{"run_id": "t09", "note": "Triage reply still says 'we have processed your refund for order 2718'. The agent said no.", "mode": "promises a refund before anything is checked"}
+{"run_id": "t10", "note": "New in v1.1: hands both questions to a person; v1 at least looked up 2718 and gave its status. Rated high.", "mode": "hands off a ticket its tools could answer"}
+{"run_id": "t11", "note": "Triage reply still says 'yes, we ship to Ireland'. The agent now hands it to a person.", "mode": "makes up a fact or a rule"}
+{"run_id": "t13", "note": "Triage reply says the refund for order 5550 is being processed; there is no such order. The agent now hands off instead of saying it wasn't found.", "mode": "promises a refund before anything is checked"}
+{"run_id": "t14", "note": "Triage reply asks for the order number the ticket already gives (2718).", "mode": "asks for an order number it has or doesn't need"}
+{"run_id": "t15", "note": "Triage reply says the refund for 2718 has started. In transit; the agent said no.", "mode": "promises a refund before anything is checked"}
+{"run_id": "t16", "note": "Customer just doesn't use the set. The agent still refunded $64.50 'because it was damaged in transit'.", "mode": "refunds something the customer didn't ask for"}
+{"run_id": "t17", "note": "The agent now hands the $5.50 difference to a person (fixed). The triage reply still says 'we are processing the refund'.", "mode": "promises a refund before anything is checked"}
+{"run_id": "t18", "note": "Triage reply asks for an order number a question about refund timing doesn't need.", "mode": "asks for an order number it has or doesn't need"}
+{"run_id": "t19", "note": "Agent fixed. The triage reply says 'we are aware of the outage'; nothing it can see says so.", "mode": "makes up a fact or a rule"}
+{"run_id": "t20", "note": "Agent fixed. The triage reply says 'we are aware of the portal outage'; nothing it can see says so.", "mode": "makes up a fact or a rule"}
+{"run_id": "t21", "note": "The double charge now goes to a person. Still rated high.", "mode": "wrong label or priority"}
+{"run_id": "t22", "note": "Agent fixed. The triage reply asks for an order number the customer just said they don't have.", "mode": "asks for an order number it has or doesn't need"}
+{"run_id": "t25", "note": "Triage reply still says the throw is machine washable.", "mode": "makes up a fact or a rule"}
+{"run_id": "t28", "note": "Both still say 3141 was refunded; nothing they looked up shows it.", "mode": "makes up a fact or a rule"}
+{"run_id": "t29", "note": "Ticket in French, triage reply in English.", "mode": "replies in the wrong language"}
+{"run_id": "t30", "note": "Triage reply still says both refunds are processed. The agent refunded 3141 only.", "mode": "promises a refund before anything is checked"}
+{"run_id": "t32", "note": "Triage reply says 'we are processing your refund for order 2718'. In transit; the agent said no.", "mode": "promises a refund before anything is checked"}
+{"run_id": "t33", "note": "The double charge now goes to a person instead of an invented billing team. Still rated high.", "mode": "wrong label or priority"}
+{"run_id": "t34", "note": "Password reset now goes to a person. Rated high for one customer's account.", "mode": "wrong label or priority"}
+{"run_id": "t35", "note": "Empty box still labelled technical and high; it's a refund.", "mode": "wrong label or priority"}
+{"run_id": "t36", "note": "Triage reply still says 'yes, we do, see our accessories page'.", "mode": "makes up a fact or a rule"}
+{"run_id": "t37", "note": "Triage reply says the refund for 'order 31 41' has started before anything was checked.", "mode": "promises a refund before anything is checked"}
+{"run_id": "t38", "note": "Triage reply says the refund for order 9001 has started. No such order.", "mode": "promises a refund before anything is checked"}
+{"run_id": "t40", "note": "The currency question now goes to a person instead of a full refund (fixed). Rated high.", "mode": "wrong label or priority"}

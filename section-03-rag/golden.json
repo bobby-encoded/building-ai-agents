@@ -1,0 +1,23 @@
+[
+  {"question": "My pour-over set arrived cracked. Can I get my money back?", "expected": ["refunds.md#Damaged items"], "split": "dev"},
+  {"question": "How many days until a refund shows up on my card?", "expected": ["refunds.md#Refund timing"], "split": "dev"},
+  {"question": "Does a refund include the shipping I paid?", "expected": ["refunds.md#Refund amount"], "split": "dev"},
+  {"question": "How much is express shipping?", "expected": ["shipping.md#Shipping costs"], "split": "dev"},
+  {"question": "My tracking has not changed for a week", "expected": ["shipping.md#Lost parcels"], "split": "dev"},
+  {"question": "Can I swap my duvet cover for a bigger size?", "expected": ["exchanges.md#Size exchanges"], "split": "dev"},
+  {"question": "Can the pour-over set go in the dishwasher?", "expected": ["warranty.md#What the warranty does not cover"], "split": "dev"},
+  {"question": "Do you take PayPal?", "expected": ["payments.md#Accepted payment methods"], "split": "dev"},
+  {"question": "Who pays import duties on an order to Canada?", "expected": ["international.md#Customs and import duties"], "split": "dev"},
+  {"question": "How do I delete my account and my data?", "expected": ["account-privacy.md#Deleting your account"], "split": "dev"},
+  {"question": "My parcel never showed up", "expected": ["shipping.md#Lost parcels"], "split": "dev"},
+  {"question": "When does my money back hit my card?", "expected": ["refunds.md#Refund timing"], "split": "dev"},
+  {"question": "Can I send back a mug I just did not like?", "expected": ["returns.md#Return window"], "split": "dev"},
+  {"question": "How long does delivery take?", "expected": ["shipping.md#Delivery times"], "split": "dev"},
+  {"question": "How should I wash the linen throw?", "expected": ["care.md#Washing linen"], "split": "dev"},
+  {"question": "Do you sell gift cards?", "expected": [], "split": "dev"},
+  {"question": "How soon will the cash be back in my account?", "expected": ["refunds.md#Refund timing"], "split": "held_out"},
+  {"question": "A teapot came smashed in the box. What now?", "expected": ["refunds.md#Damaged items"], "split": "held_out"},
+  {"question": "Is it extra to get it faster?", "expected": ["shipping.md#Shipping costs"], "split": "held_out"},
+  {"question": "I need a larger duvet cover than the one I bought", "expected": ["exchanges.md#Size exchanges"], "split": "held_out"},
+  {"question": "I forgot my login", "expected": ["account-privacy.md#Resetting your password"], "split": "held_out"}
+]

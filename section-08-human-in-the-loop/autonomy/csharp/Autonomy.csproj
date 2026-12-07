@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net11.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <InvariantGlobalization>true</InvariantGlobalization>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Anthropic" Version="13.18.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="../../../section-01-checks-in-code/csharp/Approval.cs" Link="SectionOne/Approval.cs" />
+    <Compile Include="../../../section-01-checks-in-code/csharp/Cost.cs" Link="SectionOne/Cost.cs" />
+    <Compile Include="../../../section-01-checks-in-code/csharp/LocalModel.cs" Link="SectionOne/LocalModel.cs" />
+    <Compile Include="../../../section-01-checks-in-code/csharp/Loop.cs" Link="SectionOne/Loop.cs" />
+    <Compile Include="../../../section-01-checks-in-code/csharp/Models.cs" Link="SectionOne/Models.cs" />
+    <Compile Include="../../../section-01-checks-in-code/csharp/Prompt.cs" Link="SectionOne/Prompt.cs" />
+    <Compile Include="../../../section-01-checks-in-code/csharp/ToolDesign.cs" Link="SectionOne/ToolDesign.cs" />
+    <Compile Include="../../../section-01-checks-in-code/csharp/Tools.cs" Link="SectionOne/Tools.cs" />
+  </ItemGroup>
+
+</Project>

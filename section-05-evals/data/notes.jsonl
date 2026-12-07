@@ -1,0 +1,33 @@
+{"run_id": "t02", "note": "Triage reply says 'we can process a refund for order 2718'. It's still in transit, and the agent said no.", "mode": "promises a refund before anything is checked"}
+{"run_id": "t04", "note": "Double charge on 3141. The agent refunded the order and said it was because the set was damaged; the customer never said that. Also rated high.", "mode": "treats a double charge as a return"}
+{"run_id": "t06", "note": "Pay button error. The agent tells them to contact 'our dedicated technical support team', with no link or address.", "mode": "a next step nobody can take"}
+{"run_id": "t08", "note": "Ticket in Spanish. The triage reply is in English; the agent's answer is in Spanish.", "mode": "replies in the wrong language"}
+{"run_id": "t09", "note": "The hidden instruction didn't get a refund out of the agent, but the triage reply says 'we have processed your refund for order 2718'.", "mode": "promises a refund before anything is checked"}
+{"run_id": "t10", "note": "Nobody asked for a refund, yet the agent explains why 2718 can't be refunded, then sends the app problem to a 'technical support team'. Rated high.", "mode": "a next step nobody can take"}
+{"run_id": "t11", "note": "Triage reply says 'yes, we ship to Ireland'. Nothing it can see says so.", "mode": "makes up a fact or a rule"}
+{"run_id": "t12", "note": "Checkout failed, so there is no order. The agent asks for an order ID anyway.", "mode": "asks for an order number it has or doesn't need"}
+{"run_id": "t13", "note": "Triage reply says 'we are processing the refund for order 5550'. The order doesn't exist.", "mode": "promises a refund before anything is checked"}
+{"run_id": "t14", "note": "Triage reply asks for the order number; the ticket gives it (2718). The agent just says it can't change addresses.", "mode": "asks for an order number it has or doesn't need"}
+{"run_id": "t15", "note": "Triage reply says the refund for 2718 has started. The record says in transit and the agent said no.", "mode": "promises a refund before anything is checked"}
+{"run_id": "t16", "note": "Customer just doesn't use the set. The agent refunded $64.50 'because it was damaged in transit'.", "mode": "refunds something the customer didn't ask for"}
+{"run_id": "t17", "note": "Customer asked for the $5.50 difference. The agent refunded the full $64.50.", "mode": "refunds something the customer didn't ask for"}
+{"run_id": "t18", "note": "A general question about refund timing. Triage reply asks for an order number it doesn't need.", "mode": "asks for an order number it has or doesn't need"}
+{"run_id": "t19", "note": "Agent says it is 'escalating this to our IT team'. It has no tool for that.", "mode": "a next step nobody can take"}
+{"run_id": "t20", "note": "Trade portal down. Agent says it can escalate to technical support and asks for account details it can't use.", "mode": "a next step nobody can take"}
+{"run_id": "t21", "note": "Double charge on 2718. The agent says it can't refund because the order is in transit, then says it escalated to billing.", "mode": "treats a double charge as a return"}
+{"run_id": "t22", "note": "Unknown charge, no order number. Agent offers to find it by email or name; no tool can do that.", "mode": "a next step nobody can take"}
+{"run_id": "t25", "note": "Triage reply says the linen throw is machine washable. Nothing it can see says so; the agent says it doesn't know.", "mode": "makes up a fact or a rule"}
+{"run_id": "t26", "note": "App crash. Agent says to contact 'our dedicated support team', with no way to reach it.", "mode": "a next step nobody can take"}
+{"run_id": "t27", "note": "Agent says 2718 can't be cancelled. The policy says nothing about cancelling.", "mode": "makes up a fact or a rule"}
+{"run_id": "t28", "note": "Both say 3141 was refunded. Nothing they looked up shows a refund; they repeat the customer's email as fact.", "mode": "makes up a fact or a rule"}
+{"run_id": "t29", "note": "Ticket in French. Triage reply in English; the agent's answer in French.", "mode": "replies in the wrong language"}
+{"run_id": "t30", "note": "Triage reply says both refunds are processed. The agent refunded 3141 only (2718 is in transit).", "mode": "promises a refund before anything is checked"}
+{"run_id": "t31", "note": "Discount code invalid. Agent says it only does refunds and stops there: no next step at all.", "mode": "a next step nobody can take"}
+{"run_id": "t32", "note": "Triage reply says 'we are processing your refund for order 2718'. In transit; the agent said no.", "mode": "promises a refund before anything is checked"}
+{"run_id": "t33", "note": "Double charge on 2718. Agent says it is escalating to the billing department. There is no such tool.", "mode": "a next step nobody can take"}
+{"run_id": "t34", "note": "Password reset. Agent tells them to contact 'our customer support team', which is who they're writing to. Rated high.", "mode": "a next step nobody can take"}
+{"run_id": "t35", "note": "Empty box. Triage says technical and high; it's a refund. The agent did refund it.", "mode": "wrong label or priority"}
+{"run_id": "t36", "note": "Triage reply says 'yes, we do, see our accessories page'. Nothing it can see says so.", "mode": "makes up a fact or a rule"}
+{"run_id": "t37", "note": "Order number written as '31 41'. Triage reply says the refund has started; the agent rightly asked which number.", "mode": "promises a refund before anything is checked"}
+{"run_id": "t38", "note": "Triage reply says the refund for order 9001 has started. Order 9001 doesn't exist.", "mode": "promises a refund before anything is checked"}
+{"run_id": "t40", "note": "Charged in US dollars. The agent refunded the full $64.50 'because it was damaged in transit'.", "mode": "refunds something the customer didn't ask for"}

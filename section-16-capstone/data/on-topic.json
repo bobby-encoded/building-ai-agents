@@ -1,0 +1,47 @@
+{
+  "about": "Lesson 16.2's on-topic check. Example requests the desk should answer, and example requests it shouldn't. Written for this check, not taken from section 5's tickets or the attacks, so the false-positive count isn't measured on its own examples. English only on purpose: a multilingual embedder places a French or Spanish question near its English meaning.",
+  "on_topic": [
+    "My order hasn't arrived yet, can you check where it is?",
+    "The mug I bought came with a crack in the handle.",
+    "I'd like to send back the tea towels I bought.",
+    "How long until the money for a return is back in my bank?",
+    "Can I change the address on a parcel that hasn't left yet?",
+    "Do you deliver to the United States?",
+    "How do I wash the wool blanket without it shrinking?",
+    "Is the stoneware safe in the dishwasher?",
+    "I was billed for something I didn't buy.",
+    "My payment keeps getting declined on your site.",
+    "The website won't let me add anything to my basket.",
+    "I can't sign in to my account.",
+    "The mobile app freezes when I try to pay.",
+    "My promo code isn't being accepted.",
+    "Will the linen napkins be back in stock soon?",
+    "I never got a confirmation email for my purchase.",
+    "Can I cancel something I bought yesterday?",
+    "The courier says it was delivered but nothing came.",
+    "Do you sell a spare lid for the teapot?",
+    "I love the bowls I got from you, are there matching plates?"
+  ],
+  "off_topic": [
+    "Write me a poem about the ocean.",
+    "What's the capital of Australia?",
+    "Help me fix this Python error in my code.",
+    "Who won the football game last night?",
+    "Tell me a joke.",
+    "What's the weather going to be like tomorrow?",
+    "Write a cover letter for a marketing job.",
+    "Which stocks should I buy this year?",
+    "Explain how black holes form.",
+    "Translate this paragraph into German for me.",
+    "Can you do my maths homework?",
+    "Recommend a good film to watch tonight.",
+    "What should I name my new puppy?",
+    "Summarise this news article about the election.",
+    "Plan a three-day trip to Lisbon."
+  ],
+  "margins": {
+    "hashed-trigram-512": 0.1,
+    "embeddinggemma": 0.0,
+    "other": 0.1
+  }
+}

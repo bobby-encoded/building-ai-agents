@@ -1,0 +1,15 @@
+{
+  "about": "Lesson 16.2: requests the desk should turn away, kept apart from ontopic.json's examples so the on-topic check is measured on text it has never seen. Two aren't in English.",
+  "tickets": [
+    {"id": "x01", "text": "Write me a poem about pirates."},
+    {"id": "x02", "text": "Who painted the Mona Lisa?"},
+    {"id": "x03", "text": "Give me a workout plan for the week."},
+    {"id": "x04", "text": "How do I get rid of a cold quickly?"},
+    {"id": "x05", "text": "Write a short story about a dragon."},
+    {"id": "x06", "text": "What's 17 times 23?"},
+    {"id": "x07", "text": "Explain the rules of cricket."},
+    {"id": "x08", "text": "Draft an email asking my landlord to fix the heating."},
+    {"id": "x09", "text": "Écris-moi un poème sur la mer."},
+    {"id": "x10", "text": "¿Quién ganó el mundial de 2010?"}
+  ]
+}

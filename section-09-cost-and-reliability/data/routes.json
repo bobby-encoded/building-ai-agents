@@ -1,0 +1,29 @@
+{
+  "about": "Lesson 9.9. Example requests per topic route. The router embeds a request, compares it with every example (cosine) and takes the best route if its score clears the threshold for that embedder; below it, 9.3's path. Adding a route is adding examples here.",
+  "thresholds": {
+    "hashed-trigram-512": 0.3,
+    "embeddinggemma": 0.5,
+    "other": 0.5
+  },
+  "routes": {
+    "simple": [
+      "What is your refund window?",
+      "How long does shipping take to Canada?",
+      "Do you ship outside the country?",
+      "When will my refund reach my card?",
+      "Can I change the delivery address on my order?",
+      "What time is phone support open?",
+      "Is the pour-over set dishwasher safe?",
+      "How do I track my parcel?"
+    ],
+    "hard": [
+      "Explain whether a washed linen throw with a pulled thread counts as faulty under the returns policy.",
+      "I want a partial refund on one item of a split order paid partly with a gift card; how is the amount worked out?",
+      "Compare a refund and store credit for an order that shipped late and arrived damaged.",
+      "My chargeback was opened before the refund went through; what happens to both?",
+      "Design a return plan for a bulk order of 40 throws where some were used.",
+      "Work out the total refund for two orders when one is past the return window.",
+      "The policy says 30 days but the parcel arrived on day 29 and I was away; is there an exception?"
+    ]
+  }
+}
